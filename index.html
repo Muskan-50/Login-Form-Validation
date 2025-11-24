@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!--CSS-->
+  <link rel="stylesheet" href="style.css">
+
+  <!--SweetAlert2-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.0/sweetalert2.min.css">
+</head>
+
+<body>
+  <div class="login-container">
+    <h2>Let's Login</h2>
+
+    <form onsubmit="return validateForm();">
+      <div class="input">
+        <label>UserName:</label><br>
+        <input type="text" id="username" placeholder="Enter UserName">
+        <br><br>
+      </div>
+
+      <div class="input">
+        <label>Password:</label><br>
+        <input type="password" id="password" placeholder="Enter Password"><br><br>
+      </div>
+      <button type="submit" onclick="showAlert" class="login-btn">Login</button>
+    </form>
+  </div>
+
+
+  <!-- Link to SweetAlert2 CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.0/sweetalert2.all.min.js"></script>
+
+  <!--Js -->
+  <script src="script.js"></script>
+</body>
+
+</html>
